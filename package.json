@@ -1,0 +1,21 @@
+{
+  "name": "fernando-discord-bot",
+  "version": "1.0.0",
+  "description": "Discord bot ESM con slash commands, música, GIFs y chat IA",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": {
+    "start": "node index.mjs",
+    "deploy": "node index.mjs deploy"
+  },
+  "engines": {
+    "node": ">=18.17.0"
+  },
+  "dependencies": {
+    "@discordjs/voice": "^0.16.1",
+    "discord.js": "^14.15.3",
+    "dotenv": "^16.4.5",
+    "openai": "^4.56.0",
+    "ytdl-core": "^4.11.5"
+  }
+}

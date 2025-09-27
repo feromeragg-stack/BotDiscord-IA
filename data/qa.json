@@ -1,0 +1,19 @@
+{
+  "triggers": [
+    {
+      "keywords": ["hola", "buenas", "hello", "holis"],
+      "reply": "¡Hola! ¿Cómo va, che?",
+      "gifQuery": "hello"
+    },
+    {
+      "keywords": ["gracias", "thank you"],
+      "reply": "¡De nada! ✌️",
+      "gifQuery": "thanks"
+    },
+    {
+      "keywords": ["adios", "chau", "nos vemos"],
+      "reply": "¡Nos vemos!",
+      "gifQuery": "goodbye"
+    }
+  ]
+}
